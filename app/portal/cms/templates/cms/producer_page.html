@@ -256,6 +256,24 @@
                 </div>
               </div>
             {% endif %}
+            {% if provider.foodHubs.all.count > 0 %}
+              <h4>
+                Food Hubs
+              </h4>
+              <div class="row expandable-wrap">
+                <div class="col">
+                  <div class="expandable show">
+                    {% for food_hub in provider.foodHubs.all %}
+                      <div>
+                        <a href="/producer/{{ food_hub.id }}/">
+                          {{ food_hub.name }}
+                        </a>
+                      </div>
+                    {% endfor %}
+                  </div>
+                </div>
+              </div>
+            {% endif %}
             {% if provider.orderMinimum %}
               <h4>
                 <span><img src="{% static '/providers/img/icons/i_dollar-sign.svg' %}" alt="icon order min" /></span>
