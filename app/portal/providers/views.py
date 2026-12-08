@@ -433,7 +433,7 @@ def get_results_filter_context(request, context={}):
             'facet': 'distributors',
             'image': '/static/providers/img/defaults/filter_header.png',
             'blurb': 'You can select multiple options to get more inclusive results.',
-            'order': 7,
+            'order': 6,
             'visible': True,
             'widget': 'multiselect',
             'options': []
@@ -445,6 +445,39 @@ def get_results_filter_context(request, context={}):
             'state': 'distributors' in current_state.keys() and distributor.pk in [int(x) for x in current_state['distributors']]
         })
     filters.append(distributor_filter)
+
+    try:
+        filter_obj = cms_filters.get(facet='food_hubs')
+        food_hub_filter = {
+            'name': filter_obj.name,
+            'title': filter_obj.title if filter_obj.title else filter_obj.name,
+            'facet': filter_obj.facet,
+            'image': filter_obj.image.file.url if filter_obj.image else None,
+            'blurb': filter_obj.blurb,
+            'order': filter_obj.order,
+            'visible': True,
+            'widget': 'multiselect',
+            'options': []
+        }
+    except Exception as e:
+        food_hub_filter = {
+            'name': 'Food Hubs',
+            'title': 'Food Hubs',
+            'facet': 'food_hubs',
+            'image': '/static/providers/img/defaults/filter_header.png',
+            'blurb': 'You can select multiple options to get more inclusive results.',
+            'order': 7,
+            'visible': True,
+            'widget': 'multiselect',
+            'options': []
+        }
+    for food_hub in Provider.objects.filter(isFoodHub=True).order_by('name'):
+        food_hub_filter['options'].append({
+            'value': food_hub.pk,
+            'label': food_hub.name,
+            'state': 'food_hubs' in current_state.keys() and food_hub.pk in [int(x) for x in current_state['food_hubs']]
+        })
+    filters.append(food_hub_filter)
 
     try:
         filter_obj = cms_filters.get(facet='practices')

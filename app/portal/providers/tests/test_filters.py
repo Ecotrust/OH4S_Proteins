@@ -304,12 +304,13 @@ class FilterTestCase(TestCase):
 
 
     def test_get_results_filter_context(self):
-        EXPECTED_FILTER_COUNT = 10
+        EXPECTED_FILTER_COUNT = 11
         LOCATION_FILTER_INDEX = 3
         DELIVERY_FILTER_INDEX = LOCATION_FILTER_INDEX + 1
         CATEGORY_FILTER_INDEX = LOCATION_FILTER_INDEX + 2
         DISTRIBUTOR_FILTER_INDEX = LOCATION_FILTER_INDEX + 3
-        PRACTICE_FILTER_INDEX = LOCATION_FILTER_INDEX + 4
+        FOOD_HUB_FILTER_INDEX = LOCATION_FILTER_INDEX + 4
+        PRACTICE_FILTER_INDEX = LOCATION_FILTER_INDEX + 5
 
         data = {}
 
@@ -375,6 +376,20 @@ class FilterTestCase(TestCase):
         self.assertEqual(type(distributor_filters['options'][0]['value']), int)
         self.assertEqual(type(distributor_filters['options'][0]['label']), str)
         self.assertEqual(type(distributor_filters['options'][0]['state']), bool)
+
+        # Food Hubs
+        food_hub_filters = context['filters'][FOOD_HUB_FILTER_INDEX]
+        self.assertTrue('name' in food_hub_filters.keys())
+        self.assertEqual('Food Hubs', food_hub_filters['name'])
+        self.assertTrue('facet' in food_hub_filters.keys())
+        self.assertEqual('food_hubs', food_hub_filters['facet'])
+        self.assertTrue('widget' in food_hub_filters.keys())
+        self.assertEqual('multiselect', food_hub_filters['widget'])
+        self.assertTrue('options' in food_hub_filters.keys())
+        self.assertEqual(Provider.objects.filter(isFoodHub=True).count(), len(food_hub_filters['options']))
+        self.assertEqual(type(food_hub_filters['options'][0]['value']), int)
+        self.assertEqual(type(food_hub_filters['options'][0]['label']), str)
+        self.assertEqual(type(food_hub_filters['options'][0]['state']), bool)
 
         # Production Practices
         practice_filters = context['filters'][PRACTICE_FILTER_INDEX]

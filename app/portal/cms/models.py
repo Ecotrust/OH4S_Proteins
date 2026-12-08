@@ -285,6 +285,7 @@ class Filter(models.Model):
         ('delivery_methods', 'Delivery Methods'),
         ('product_categories', 'Product Categories'),
         ('distributors', 'Distributors'),
+        ('food_hubs', 'Food Hubs'),
         ('practices', 'Practices'),
         ('languages', 'Languages'),
     )

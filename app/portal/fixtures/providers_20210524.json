@@ -1417,6 +1417,8 @@
   "model": "providers.provider",
   "pk": 5,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Carman Ranch",
     "outreachConductor": "Kristy Athens",
     "dateInfoAdded": "2019-02-19T19:02:29.172Z",
@@ -1472,6 +1474,8 @@
   "model": "providers.provider",
   "pk": 8,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Crown C Farms",
     "outreachConductor": "Laurie",
     "dateInfoAdded": "2019-03-06T19:33:33.914Z",
@@ -1529,6 +1533,8 @@
   "model": "providers.provider",
   "pk": 11,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Barley Beef",
     "outreachConductor": "Laurie",
     "dateInfoAdded": "2019-03-14T20:43:14.356Z",
@@ -1582,6 +1588,8 @@
   "model": "providers.provider",
   "pk": 12,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Pat~n~Tams Beef",
     "outreachConductor": "Angie",
     "dateInfoAdded": "2019-03-14T20:55:53.542Z",
@@ -1649,6 +1657,8 @@
   "model": "providers.provider",
   "pk": 13,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Mahonia Gardens",
     "outreachConductor": "Laurie, High Desert Food & Farm Alliance",
     "dateInfoAdded": "2019-04-12T19:57:05.380Z",
@@ -1706,6 +1716,8 @@
   "model": "providers.provider",
   "pk": 14,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Seed to Table Farm",
     "outreachConductor": "Laurie, High Desert Food & Farm Alliance",
     "dateInfoAdded": "2019-04-12T20:15:31.878Z",
@@ -1757,6 +1769,8 @@
   "model": "providers.provider",
   "pk": 15,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Sakari Farms",
     "outreachConductor": "Laurie, High Desert Food & Farm Alliance",
     "dateInfoAdded": "2019-04-12T20:51:13.057Z",
@@ -1812,6 +1826,8 @@
   "model": "providers.provider",
   "pk": 16,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Boundless Farmstead",
     "outreachConductor": "Laurie, High Desert Food & Farm Alliance",
     "dateInfoAdded": "2019-04-12T21:24:29.275Z",
@@ -1870,6 +1886,8 @@
   "model": "providers.provider",
   "pk": 17,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Moon River Farm",
     "outreachConductor": "Food Roots",
     "dateInfoAdded": "2019-04-29T17:02:02.967Z",
@@ -1924,6 +1942,8 @@
   "model": "providers.provider",
   "pk": 19,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Port Orford Sustainable Seafood",
     "outreachConductor": "Daniella Williams",
     "dateInfoAdded": "2019-05-13T00:19:39.953Z",
@@ -1975,6 +1995,8 @@
   "model": "providers.provider",
   "pk": 20,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Estill Farms LLC",
     "outreachConductor": "Daniella Williams",
     "dateInfoAdded": "2019-05-13T00:43:24.761Z",
@@ -2028,6 +2050,8 @@
   "model": "providers.provider",
   "pk": 21,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Valley Flora",
     "outreachConductor": "Daniella Williams",
     "dateInfoAdded": "2019-05-13T01:05:24.402Z",
@@ -2079,6 +2103,8 @@
   "model": "providers.provider",
   "pk": 22,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Lenhe Farms",
     "outreachConductor": "Daniella Williams",
     "dateInfoAdded": "2019-05-13T01:14:49.245Z",
@@ -2129,6 +2155,8 @@
   "model": "providers.provider",
   "pk": 23,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Valadez Organic Produce",
     "outreachConductor": "Daniella Williams",
     "dateInfoAdded": "2019-05-13T02:02:01.698Z",
@@ -2181,6 +2209,8 @@
   "model": "providers.provider",
   "pk": 24,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Aichele Farms",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-13T02:30:10.530Z",
@@ -2241,6 +2271,8 @@
   "model": "providers.provider",
   "pk": 25,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Key Family Fruit Farm",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-13T02:43:33.935Z",
@@ -2290,6 +2322,8 @@
   "model": "providers.provider",
   "pk": 26,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Crafton Farms",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-13T02:53:39.177Z",
@@ -2340,6 +2374,8 @@
   "model": "providers.provider",
   "pk": 27,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "K & K Blueberries",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-13T03:00:35.987Z",
@@ -2394,6 +2430,8 @@
   "model": "providers.provider",
   "pk": 28,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Walchli Farms",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-14T23:17:30.033Z",
@@ -2447,6 +2485,8 @@
   "model": "providers.provider",
   "pk": 29,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Pat N Tams",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-14T23:48:23.311Z",
@@ -2515,6 +2555,8 @@
   "model": "providers.provider",
   "pk": 30,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Rowbury Apples",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-22T00:48:39.931Z",
@@ -2564,6 +2606,8 @@
   "model": "providers.provider",
   "pk": 31,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "3rd Gen Farms",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-22T00:58:50.357Z",
@@ -2617,6 +2661,8 @@
   "model": "providers.provider",
   "pk": 32,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Bud Rich Potato",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-22T01:10:02.492Z",
@@ -2704,6 +2750,8 @@
   "model": "providers.provider",
   "pk": 33,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Way of Life Farms",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-05-22T01:26:26.459Z",
@@ -2755,6 +2803,8 @@
   "model": "providers.provider",
   "pk": 34,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Umpqua Dairy",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-05-30T02:08:19.364Z",
@@ -2844,6 +2894,8 @@
   "model": "providers.provider",
   "pk": 35,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Hummingbird Wholesale",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-05-31T19:17:42.751Z",
@@ -2905,6 +2957,8 @@
   "model": "providers.provider",
   "pk": 36,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "The Bread Stop",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-05-31T19:39:21.184Z",
@@ -2957,6 +3011,8 @@
   "model": "providers.provider",
   "pk": 37,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "De Casa Fine Foods",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-05-31T20:07:42.936Z",
@@ -3017,6 +3073,8 @@
   "model": "providers.provider",
   "pk": 38,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Farmers Table Grapes",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-05-31T20:23:07.399Z",
@@ -3069,6 +3127,8 @@
   "model": "providers.provider",
   "pk": 39,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Oregon Fruit Products",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-05-31T20:34:32.688Z",
@@ -3155,6 +3215,8 @@
   "model": "providers.provider",
   "pk": 40,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Deck Family Farm",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-05-31T20:48:33.004Z",
@@ -3214,6 +3276,8 @@
   "model": "providers.provider",
   "pk": 41,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Casad Family Farms",
     "outreachConductor": "Laurie Wayne",
     "dateInfoAdded": "2019-06-01T23:28:14.696Z",
@@ -3268,6 +3332,8 @@
   "model": "providers.provider",
   "pk": 42,
   "fields": {
+    "isFoodHub": true,
+    "foodHubs": [],
     "name": "Rainshadow Organics",
     "outreachConductor": "Laurie Wayne",
     "dateInfoAdded": "2019-06-01T23:49:34.200Z",
@@ -3321,6 +3387,8 @@
   "model": "providers.provider",
   "pk": 43,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Classic Foods",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-06-03T02:13:09.716Z",
@@ -3375,6 +3443,8 @@
   "model": "providers.provider",
   "pk": 44,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Roadrunner Pizza",
     "outreachConductor": "Jordan Bryant",
     "dateInfoAdded": "2019-06-03T02:48:14.654Z",
@@ -3468,6 +3538,8 @@
   "model": "providers.provider",
   "pk": 45,
   "fields": {
+    "isFoodHub": true,
+    "foodHubs": [],
     "name": "Hood River Organic",
     "outreachConductor": "Kiara Kashuba",
     "dateInfoAdded": "2019-06-03T03:07:54.793Z",
@@ -3520,6 +3592,8 @@
   "model": "providers.provider",
   "pk": 46,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Stepping Stone Farm LLC",
     "outreachConductor": "Kiara Kashuba",
     "dateInfoAdded": "2019-06-03T04:18:01.442Z",
@@ -3573,6 +3647,8 @@
   "model": "providers.provider",
   "pk": 47,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Peachwood Orchard LLC",
     "outreachConductor": "Kiara Kashuba",
     "dateInfoAdded": "2019-06-03T04:32:06.678Z",
@@ -3628,6 +3704,8 @@
   "model": "providers.provider",
   "pk": 48,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Fry Family Farm",
     "outreachConductor": "Sheila Carder, RVF2S",
     "dateInfoAdded": "2019-07-10T16:39:16.450Z",
@@ -3686,6 +3764,8 @@
   "model": "providers.provider",
   "pk": 49,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Ella Bella Farms",
     "outreachConductor": "Sheila Carder, RVF2S",
     "dateInfoAdded": "2019-07-10T16:49:00.222Z",
@@ -3741,6 +3821,8 @@
   "model": "providers.provider",
   "pk": 50,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Smith Frozen Foods",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-07-17T17:50:33.331Z",
@@ -3828,6 +3910,8 @@
   "model": "providers.provider",
   "pk": 51,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "TerraSol Organics",
     "outreachConductor": "Sheila Foster Carder",
     "dateInfoAdded": "2019-08-14T21:53:16.924Z",
@@ -3881,6 +3965,8 @@
   "model": "providers.provider",
   "pk": 52,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "3rd Gen Farms",
     "outreachConductor": "Angie Treadwell",
     "dateInfoAdded": "2019-08-16T17:50:02.306Z",
@@ -3935,6 +4021,8 @@
   "model": "providers.provider",
   "pk": 53,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Umi Organic",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2019-08-16T23:07:37.228Z",
@@ -4006,6 +4094,8 @@
   "model": "providers.provider",
   "pk": 54,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Kiyokawa Family Orchards",
     "outreachConductor": "Kiara, Gorge Grown",
     "dateInfoAdded": "2019-08-20T23:36:08.370Z",
@@ -4067,6 +4157,8 @@
   "model": "providers.provider",
   "pk": 55,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Blue Fox Farm",
     "outreachConductor": "Dean",
     "dateInfoAdded": "2019-08-28T23:06:24.633Z",
@@ -4119,6 +4211,8 @@
   "model": "providers.provider",
   "pk": 56,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Barking Moon Farm",
     "outreachConductor": "Dean",
     "dateInfoAdded": "2019-08-28T23:49:22.851Z",
@@ -4169,6 +4263,8 @@
   "model": "providers.provider",
   "pk": 57,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Dayton Natural Meats",
     "outreachConductor": "Angela Hedstrom, Ecotrust",
     "dateInfoAdded": "2019-09-05T20:21:17.832Z",
@@ -4259,6 +4355,8 @@
   "model": "providers.provider",
   "pk": 58,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Salant Family Ranch",
     "outreachConductor": "Dean",
     "dateInfoAdded": "2019-09-07T23:44:45.254Z",
@@ -4309,6 +4407,8 @@
   "model": "providers.provider",
   "pk": 59,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Dauenhauer Beef",
     "outreachConductor": "Dean",
     "dateInfoAdded": "2019-09-08T00:03:11.033Z",
@@ -4359,6 +4459,8 @@
   "model": "providers.provider",
   "pk": 60,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Sherry's Pasta",
     "outreachConductor": "Sheila RVF2S",
     "dateInfoAdded": "2019-09-08T00:24:26.030Z",
@@ -4409,6 +4511,8 @@
   "model": "providers.provider",
   "pk": 61,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Ankeny Lakes/ St. Maries Wild Rice",
     "outreachConductor": "Jordan",
     "dateInfoAdded": "2019-09-09T03:22:17.376Z",
@@ -4496,6 +4600,8 @@
   "model": "providers.provider",
   "pk": 62,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Wildtime Foods",
     "outreachConductor": "Jordan",
     "dateInfoAdded": "2019-09-09T03:29:39.197Z",
@@ -4547,6 +4653,8 @@
   "model": "providers.provider",
   "pk": 63,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Organically Grown Company",
     "outreachConductor": "Jordan",
     "dateInfoAdded": "2019-09-09T03:40:12.909Z",
@@ -4634,6 +4742,8 @@
   "model": "providers.provider",
   "pk": 64,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Field's Grassfed Beef",
     "outreachConductor": "Jordan",
     "dateInfoAdded": "2019-09-09T04:19:39.207Z",
@@ -4717,6 +4827,8 @@
   "model": "providers.provider",
   "pk": 65,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Fresh Nature Foods",
     "outreachConductor": "Jordan",
     "dateInfoAdded": "2019-09-09T04:34:12.821Z",
@@ -4802,6 +4914,8 @@
   "model": "providers.provider",
   "pk": 66,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Myrtle Creek Farm",
     "outreachConductor": "Daniella, NeighborWorks Umpqua",
     "dateInfoAdded": "2019-10-09T19:15:54.345Z",
@@ -4866,6 +4980,8 @@
   "model": "providers.provider",
   "pk": 67,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Wandering Roots Farm",
     "outreachConductor": "Dean, RVF2S",
     "dateInfoAdded": "2019-10-09T19:39:22.836Z",
@@ -4916,6 +5032,8 @@
   "model": "providers.provider",
   "pk": 68,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Pickled Planet",
     "outreachConductor": "Sheila Carder, RVF2S",
     "dateInfoAdded": "2019-10-09T19:51:16.460Z",
@@ -4966,6 +5084,8 @@
   "model": "providers.provider",
   "pk": 69,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Fox Run Farm",
     "outreachConductor": "Dean, RVF2S",
     "dateInfoAdded": "2019-10-21T17:04:04.592Z",
@@ -5016,6 +5136,8 @@
   "model": "providers.provider",
   "pk": 70,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Flying T Ranch",
     "outreachConductor": "Patty Case, OSU Ext",
     "dateInfoAdded": "2019-12-17T17:54:45.167Z",
@@ -5107,6 +5229,8 @@
   "model": "providers.provider",
   "pk": 71,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Aloha Produce Services",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2019-12-17T18:14:28.847Z",
@@ -5162,6 +5286,8 @@
   "model": "providers.provider",
   "pk": 72,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Fresh Elements Farm LLC",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2019-12-18T20:23:15.801Z",
@@ -5252,6 +5378,8 @@
   "model": "providers.provider",
   "pk": 73,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Zenner's Sausage Co.",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2020-01-03T19:27:23.483Z",
@@ -5354,6 +5482,8 @@
   "model": "providers.provider",
   "pk": 74,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Stoneboat Farm",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2020-01-03T19:57:08.580Z",
@@ -5405,6 +5535,8 @@
   "model": "providers.provider",
   "pk": 75,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Goody Man Distributing",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2020-01-03T21:42:49.735Z",
@@ -5465,6 +5597,8 @@
   "model": "providers.provider",
   "pk": 76,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Ashby Family Farms",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2020-01-06T19:53:56.484Z",
@@ -5518,6 +5652,8 @@
   "model": "providers.provider",
   "pk": 77,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Rallenti Pasta Company",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2020-03-04T17:42:05.096Z",
@@ -5570,6 +5706,8 @@
   "model": "providers.provider",
   "pk": 78,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Zenger Farm",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2020-03-23T20:59:07.973Z",
@@ -5622,6 +5760,8 @@
   "model": "providers.provider",
   "pk": 79,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Sauvie Island Growers",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2020-03-23T21:20:13.703Z",
@@ -5672,6 +5812,8 @@
   "model": "providers.provider",
   "pk": 80,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Whistling Duck Farm",
     "outreachConductor": "Dean, RVF2S",
     "dateInfoAdded": "2020-03-23T21:50:22.099Z",
@@ -5718,6 +5860,8 @@
   "model": "providers.provider",
   "pk": 81,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Zoom Out Mycology",
     "outreachConductor": "Dean, RVF2S",
     "dateInfoAdded": "2020-03-23T22:12:03.684Z",
@@ -5769,6 +5913,8 @@
   "model": "providers.provider",
   "pk": 82,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Ron LeFore Apple Farm",
     "outreachConductor": "Angie Treadwell, OSU Extension Umatilla and Morrow Counties",
     "dateInfoAdded": "2020-04-29T20:48:02.747Z",
@@ -5859,6 +6005,8 @@
   "model": "providers.provider",
   "pk": 83,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Pacific Coast Fruit Company",
     "outreachConductor": "Angela, Ecotrust",
     "dateInfoAdded": "2020-04-29T21:21:55.794Z",
@@ -5927,6 +6075,8 @@
   "model": "providers.provider",
   "pk": 84,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Jimenez Farm",
     "outreachConductor": "Karen Wagner, SLC",
     "dateInfoAdded": "2020-05-26T21:22:00.860Z",
@@ -5982,6 +6132,8 @@
   "model": "providers.provider",
   "pk": 85,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Red Hat Melons",
     "outreachConductor": "Jessica, Corvallis Environmental Center",
     "dateInfoAdded": "2020-06-02T22:12:11.208Z",
@@ -6033,6 +6185,8 @@
   "model": "providers.provider",
   "pk": 86,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Springbank Farm",
     "outreachConductor": "Jessica, Corvallis Environmental Center",
     "dateInfoAdded": "2020-06-02T22:25:25.164Z",
@@ -6089,6 +6243,8 @@
   "model": "providers.provider",
   "pk": 87,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "PK Pastures",
     "outreachConductor": "Jessica, Corvallis Environmental Center",
     "dateInfoAdded": "2020-06-02T22:37:15.317Z",
@@ -6143,6 +6299,8 @@
   "model": "providers.provider",
   "pk": 88,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Neighborhood Beef, LLC",
     "outreachConductor": "Genuine Wallowa County, LLC",
     "dateInfoAdded": "2021-03-10T23:05:17.248Z",
@@ -6199,6 +6357,8 @@
   "model": "providers.provider",
   "pk": 89,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Plaisance Ranch",
     "outreachConductor": "Abigail Blinn",
     "dateInfoAdded": "2021-03-17T22:40:11.419Z",
@@ -6252,6 +6412,8 @@
   "model": "providers.provider",
   "pk": 90,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Winter Green Farm",
     "outreachConductor": "Kristy Athens",
     "dateInfoAdded": "2021-03-24T19:51:04.421Z",
@@ -6310,6 +6472,8 @@
   "model": "providers.provider",
   "pk": 91,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Nella Mae's Farm",
     "outreachConductor": "Kristy Athens",
     "dateInfoAdded": "2021-03-24T20:05:38.763Z",
@@ -6367,6 +6531,8 @@
   "model": "providers.provider",
   "pk": 92,
   "fields": {
+    "isFoodHub": false,
+    "foodHubs": [],
     "name": "Fog Hollow Farm",
     "outreachConductor": "La'akea Kaufman",
     "dateInfoAdded": "2021-04-22T14:22:47.680Z",
