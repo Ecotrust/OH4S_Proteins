@@ -245,7 +245,7 @@
                   <div class="expandable show">
                     {% for distributor in provider.distributors.all %}
                       {% if distributor.has_popup %}
-                        <div data-bs-toggle="modal" data-bs-target="#distributor-{{ distributor.id }}">
+                        <div data-bs-toggle="modal" data-bs-target="#distributor-{{ distributor.id }}" class="text-decoration-underline" role="button">
                       {% else %}
                         <div>
                       {% endif %}
