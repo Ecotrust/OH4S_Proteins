@@ -245,6 +245,8 @@ class Provider(models.Model):
     deliveryMinimum = MoneyField(max_digits=8, decimal_places=2, default_currency='USD', null=True, blank=True, default=None, verbose_name='Delivery Minimum')
     distributors = models.ManyToManyField(Distributor, blank=True)
     productionPractices = models.ManyToManyField(ProductionPractice, blank=True, verbose_name='Production Practices')
+    foodHubs = models.ManyToManyField("self", symmetrical=False, blank=True, limit_choices_to={'isFoodHub': True}, related_name="food_hubs", verbose_name='Food Hubs')
+    isFoodHub = models.BooleanField(default=False, verbose_name='This supplier is a food hub')
 
     class Meta:
         verbose_name="supplier"
