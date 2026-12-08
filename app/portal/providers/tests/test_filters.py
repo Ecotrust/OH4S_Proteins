@@ -469,4 +469,27 @@ class FilterTestCase(TestCase):
             sorted(provider['id'] for provider in invalid_filter_request['providers']),
         )
 
+    def test_get_results_filter_context_with_food_hub_filter(self):
+        # search results should include the food hub and any other providers
+        # that use the food hub.
+        
+        # food hub provider
+        food_hub = Provider.objects.get(pk=45)
+        # provider with this food hub
+        providers_with_food_hub = Provider.objects.filter(foodHubs=food_hub)
+        request = self.factory.get('/results', data={'food_hubs': food_hub.pk})
+        context = get_results_filter_context(request)
+        self.assertIn('food_hubs', [item.get('facet') for item in context['filters']])
+        valid_filters = [{'key': 'food_hubs', 'value': [food_hub.pk]}]
+        expected_request = self.filter_request(valid_filters)
+        self.assertEqual(
+            sorted(provider['id'] for provider in expected_request['providers']),
+            sorted([food_hub.id] + [p.id for p in providers_with_food_hub]),
+        )
+
+
+
+
+
+
 

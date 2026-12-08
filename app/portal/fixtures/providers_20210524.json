@@ -3332,7 +3332,7 @@
   "model": "providers.provider",
   "pk": 42,
   "fields": {
-    "isFoodHub": true,
+    "isFoodHub": false,
     "foodHubs": [],
     "name": "Rainshadow Organics",
     "outreachConductor": "Laurie Wayne",
@@ -3387,7 +3387,7 @@
   "model": "providers.provider",
   "pk": 43,
   "fields": {
-    "isFoodHub": false,
+    "isFoodHub": true,
     "foodHubs": [],
     "name": "Classic Foods",
     "outreachConductor": "Jordan Bryant",
@@ -3593,7 +3593,7 @@
   "pk": 46,
   "fields": {
     "isFoodHub": false,
-    "foodHubs": [],
+    "foodHubs": [45],
     "name": "Stepping Stone Farm LLC",
     "outreachConductor": "Kiara Kashuba",
     "dateInfoAdded": "2019-06-03T04:18:01.442Z",

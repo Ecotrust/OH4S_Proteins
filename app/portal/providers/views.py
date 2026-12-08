@@ -853,6 +853,19 @@ def run_filters(request, providers):
             provider_ids = list(set(provider_ids + new_provider_ids))
         providers = providers.filter(pk__in=provider_ids)
         filters['Distributors'].sort(key=lambda x: x['name'])
+    if 'food_hubs' in body.keys():
+        # Many-to-many (OR)
+        # Include the food hub itself and any providers that use it.
+        food_hubs = Provider.objects.filter(pk__in=body['food_hubs'], isFoodHub=True)
+        providers_with_food_hub = Provider.objects.filter(foodHubs__in=food_hubs)
+        filters['Food Hubs'] = []
+        provider_ids = []
+        for food_hub in food_hubs | providers_with_food_hub:
+            filters['Food Hubs'].append({'id': food_hub.pk, 'name': str(food_hub)})
+            provider_ids = list(set(provider_ids + [food_hub.pk]))
+        providers = providers.filter(pk__in=provider_ids)
+        filters['Food Hubs'].sort(key=lambda x: x['name'])
+
     if 'practices' in body.keys():
         # Many-to-many (OR)
         practices = ProductionPractice.objects.filter(pk__in=body['practices'])
