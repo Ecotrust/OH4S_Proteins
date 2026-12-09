@@ -858,11 +858,11 @@ def run_filters(request, providers):
         # Include the food hub itself and any providers that use it.
         food_hubs = Provider.objects.filter(pk__in=body['food_hubs'], isFoodHub=True)
         providers_with_food_hub = Provider.objects.filter(foodHubs__in=food_hubs)
-        filters['Food Hubs'] = []
-        provider_ids = []
-        for food_hub in food_hubs | providers_with_food_hub:
-            filters['Food Hubs'].append({'id': food_hub.pk, 'name': str(food_hub)})
-            provider_ids = list(set(provider_ids + [food_hub.pk]))
+        filters['Food Hubs'] = [
+             {'id': food_hub.pk, 'name': str(food_hub)}
+             for food_hub in food_hubs
+         ]
+        provider_ids = list((food_hubs | providers_with_food_hub).values_list('pk', flat=True).distinct())
         providers = providers.filter(pk__in=provider_ids)
         filters['Food Hubs'].sort(key=lambda x: x['name'])
 
