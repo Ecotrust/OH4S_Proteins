@@ -245,12 +245,30 @@
                   <div class="expandable show">
                     {% for distributor in provider.distributors.all %}
                       {% if distributor.has_popup %}
-                        <div data-bs-toggle="modal" data-bs-target="#distributor-{{ distributor.id }}">
+                        <div data-bs-toggle="modal" data-bs-target="#distributor-{{ distributor.id }}" class="text-decoration-underline" role="button">
                       {% else %}
                         <div>
                       {% endif %}
                           {{ distributor.name }}
                         </div>
+                    {% endfor %}
+                  </div>
+                </div>
+              </div>
+            {% endif %}
+            {% if provider.foodHubs.all.count > 0 %}
+              <h4>
+                Food Hubs
+              </h4>
+              <div class="row expandable-wrap">
+                <div class="col">
+                  <div class="expandable show">
+                    {% for food_hub in provider.foodHubs.all %}
+                      <div>
+                        <a href="/producer/{{ food_hub.id }}/">
+                          {{ food_hub.name }}
+                        </a>
+                      </div>
                     {% endfor %}
                   </div>
                 </div>

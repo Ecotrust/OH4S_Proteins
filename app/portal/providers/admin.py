@@ -92,6 +92,8 @@ class ProviderAdmin(admin.ModelAdmin):
             'fields': (
                 'regionalAvailability',
                 'deliveryMethods',
+                'isFoodHub',
+                'foodHubs',
                 'distributors',
                 # ('orderMinimum', 'deliveryMinimum',),
                 'orderMinimum',

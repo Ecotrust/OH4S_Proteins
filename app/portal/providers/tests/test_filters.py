@@ -33,7 +33,7 @@ class FilterTestCase(TestCase):
         results = filter(request)
         content = json.loads(results.content)
         providers_response = content[0]
-        return providers_response
+        return content
 
     def test_fixtres(self):
         # self.assertTrue(Project.objects.all().count() > 0)
@@ -64,7 +64,8 @@ class FilterTestCase(TestCase):
             }
         ]
         results = self.filter_request(json_filters)
-        for provider in results['providers']:
+        provider_response = results[0]
+        for provider in provider_response['providers']:
             self.assertTrue('product_categories' in  provider.keys())
             product_images = [x['image'] for x in provider['product_categories']]
             self.assertTrue(apples_category.image_string in product_images)
@@ -85,7 +86,7 @@ class FilterTestCase(TestCase):
         ]
         results = self.filter_request(json_filters)
         # we don't return any identity information, so just check the number of providers returned for this filter
-        self.assertTrue(len(results['providers']) == 6)
+        self.assertTrue(len(results[0]['providers']) == 6)
 
     def test_homepage_filters_county(self):
         # Create json filter object
@@ -103,7 +104,7 @@ class FilterTestCase(TestCase):
         ]
         results = self.filter_request(json_filters)
         # we don't return any county information, so just check the number of providers returned for this filter
-        self.assertTrue(len(results['providers']) == 22)
+        self.assertTrue(len(results[0]['providers']) == 22)
 
     def test_homepage_filters_component(self):
         # Create json filter object
@@ -121,7 +122,7 @@ class FilterTestCase(TestCase):
         ]
         results = self.filter_request(json_filters)
         # we don't return any component category information, so just check the number of providers returned for this filter
-        self.assertTrue(len(results['providers']) == 24)
+        self.assertTrue(len(results[0]['providers']) == 24)
 
 
     def test_homepage_filters_composite(self):
@@ -166,7 +167,7 @@ class FilterTestCase(TestCase):
             }
         ]
         results = self.filter_request(json_filters)
-        for provider in results['providers']:
+        for provider in results[0]['providers']:
             self.assertTrue('product_categories' in  provider.keys())
             product_images = [x['image'] for x in provider['product_categories']]
             self.assertTrue(beets.image_string in product_images)
@@ -190,7 +191,7 @@ class FilterTestCase(TestCase):
             }
         ]
         results = self.filter_request(json_filters)
-        for provider in results['providers']:
+        for provider in results[0]['providers']:
             self.assertTrue('product_categories' in  provider.keys())
             product_images = [x['image'] for x in provider['product_categories']]
             self.assertTrue(asparagus_category.image_string in product_images)
@@ -207,7 +208,7 @@ class FilterTestCase(TestCase):
         ]
         results = self.filter_request(json_filters)
         # we dont return any county information, so just check the number of providers returned for this filter
-        self.assertTrue(len(results['providers']) == 7)
+        self.assertTrue(len(results[0]['providers']) == 7)
 
         # DELIVERY METHOD
         supplier_delivers = DeliveryMethod.objects.get(name='Supplier Delivers')
@@ -221,7 +222,7 @@ class FilterTestCase(TestCase):
         ]
         results = self.filter_request(json_filters)
         # we dont return any delivery method information, so just check the number of providers returned for this filter
-        self.assertTrue(len(results['providers']) == 72)
+        self.assertTrue(len(results[0]['providers']) == 72)
 
         # DISTRIBUTORS
         sysco = Distributor.objects.get(name='Sysco')
@@ -234,7 +235,7 @@ class FilterTestCase(TestCase):
             }
         ]
         results = self.filter_request(json_filters)
-        results_length = len(results['providers'])
+        results_length = len(results[0]['providers'])
         # we dont return any distributor information, so just check the number of providers returned for this filter
         self.assertTrue(results_length == 7)
 
@@ -250,7 +251,7 @@ class FilterTestCase(TestCase):
         ]
         results = self.filter_request(json_filters)
         # we dont return any production practice information, so just check the number of providers returned for this filter
-        self.assertTrue(len(results['providers']) == 4)
+        self.assertTrue(len(results[0]['providers']) == 4)
 
     def test_get_home_filter_context(self):
         request = self.factory.get('/')
@@ -304,12 +305,13 @@ class FilterTestCase(TestCase):
 
 
     def test_get_results_filter_context(self):
-        EXPECTED_FILTER_COUNT = 10
+        EXPECTED_FILTER_COUNT = 11
         LOCATION_FILTER_INDEX = 3
         DELIVERY_FILTER_INDEX = LOCATION_FILTER_INDEX + 1
         CATEGORY_FILTER_INDEX = LOCATION_FILTER_INDEX + 2
         DISTRIBUTOR_FILTER_INDEX = LOCATION_FILTER_INDEX + 3
-        PRACTICE_FILTER_INDEX = LOCATION_FILTER_INDEX + 4
+        FOOD_HUB_FILTER_INDEX = LOCATION_FILTER_INDEX + 4
+        PRACTICE_FILTER_INDEX = LOCATION_FILTER_INDEX + 5
 
         data = {}
 
@@ -375,6 +377,20 @@ class FilterTestCase(TestCase):
         self.assertEqual(type(distributor_filters['options'][0]['value']), int)
         self.assertEqual(type(distributor_filters['options'][0]['label']), str)
         self.assertEqual(type(distributor_filters['options'][0]['state']), bool)
+
+        # Food Hubs
+        food_hub_filters = context['filters'][FOOD_HUB_FILTER_INDEX]
+        self.assertTrue('name' in food_hub_filters.keys())
+        self.assertEqual('Food Hubs', food_hub_filters['name'])
+        self.assertTrue('facet' in food_hub_filters.keys())
+        self.assertEqual('food_hubs', food_hub_filters['facet'])
+        self.assertTrue('widget' in food_hub_filters.keys())
+        self.assertEqual('multiselect', food_hub_filters['widget'])
+        self.assertTrue('options' in food_hub_filters.keys())
+        self.assertEqual(Provider.objects.filter(isFoodHub=True).count(), len(food_hub_filters['options']))
+        self.assertEqual(type(food_hub_filters['options'][0]['value']), int)
+        self.assertEqual(type(food_hub_filters['options'][0]['label']), str)
+        self.assertEqual(type(food_hub_filters['options'][0]['state']), bool)
 
         # Production Practices
         practice_filters = context['filters'][PRACTICE_FILTER_INDEX]
@@ -450,8 +466,27 @@ class FilterTestCase(TestCase):
         expected_request = self.filter_request(valid_filters)
         invalid_filter_request = self.filter_request(valid_filters + [{'key': 'product_forms', 'value': [fresh_carrots.pk]}])
         self.assertEqual(
-            sorted(provider['id'] for provider in expected_request['providers']),
-            sorted(provider['id'] for provider in invalid_filter_request['providers']),
+            sorted(provider['id'] for provider in expected_request[0]['providers']),
+            sorted(provider['id'] for provider in invalid_filter_request[0]['providers']),
         )
 
-
+    def test_get_results_filter_context_with_food_hub_filter(self):
+        # search results should include the food hub and any other providers
+        # that use the food hub.
+        
+        # food hub provider
+        food_hub = Provider.objects.get(pk=45)
+        # provider with this food hub
+        providers_with_food_hub = Provider.objects.filter(foodHubs=food_hub)
+        request = self.factory.get('/results', data={'food_hubs': food_hub.pk})
+        context = get_results_filter_context(request)
+        self.assertIn('food_hubs', [item.get('facet') for item in context['filters']])
+        valid_filters = [{'key': 'food_hubs', 'value': [food_hub.pk]}]
+        expected_request = self.filter_request(valid_filters)
+        self.assertEqual(
+            sorted(provider['id'] for provider in expected_request[0]['providers']),
+            sorted([food_hub.id] + [p.id for p in providers_with_food_hub]),
+        )
+        # Check that the JSON response for the filters includes the correct food hub filter, 
+        # not the providers with the food hub
+        self.assertEqual(json.loads(expected_request[1]), {'food_hubs': [str(food_hub.pk)]})
